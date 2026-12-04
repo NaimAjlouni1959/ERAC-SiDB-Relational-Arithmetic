@@ -1,0 +1,1678 @@
+[
+  {
+    "candidate": "G02_margin",
+    "control": "target",
+    "mu_eV": -0.32,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_margin",
+    "control": "target",
+    "mu_eV": -0.36,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_margin",
+    "control": "target",
+    "mu_eV": -0.41376638697849266,
+    "admissible": 3,
+    "valid_admissible": 2,
+    "ground": 2,
+    "invalid_ground": 0,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_margin",
+    "control": "target",
+    "mu_eV": -0.41176638697849266,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_margin",
+    "control": "target",
+    "mu_eV": -0.32143755831410237,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_margin",
+    "control": "target",
+    "mu_eV": -0.31943755831410237,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_margin",
+    "control": "zero",
+    "mu_eV": -0.32,
+    "admissible": 2,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_margin",
+    "control": "zero",
+    "mu_eV": -0.36,
+    "admissible": 3,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_robust",
+    "control": "target",
+    "mu_eV": -0.32,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_robust",
+    "control": "target",
+    "mu_eV": -0.36,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_robust",
+    "control": "target",
+    "mu_eV": -0.4143729880490562,
+    "admissible": 3,
+    "valid_admissible": 2,
+    "ground": 2,
+    "invalid_ground": 0,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_robust",
+    "control": "target",
+    "mu_eV": -0.4123729880490562,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_robust",
+    "control": "target",
+    "mu_eV": -0.32184195902781143,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_robust",
+    "control": "target",
+    "mu_eV": -0.31984195902781143,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_robust",
+    "control": "zero",
+    "mu_eV": -0.32,
+    "admissible": 2,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G02_robust",
+    "control": "zero",
+    "mu_eV": -0.36,
+    "admissible": 3,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_margin",
+    "control": "target",
+    "mu_eV": -0.32,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_margin",
+    "control": "target",
+    "mu_eV": -0.36,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_margin",
+    "control": "target",
+    "mu_eV": -0.4264028431954501,
+    "admissible": 5,
+    "valid_admissible": 3,
+    "ground": 3,
+    "invalid_ground": 0,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_margin",
+    "control": "target",
+    "mu_eV": -0.4244028431954501,
+    "admissible": 6,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_margin",
+    "control": "target",
+    "mu_eV": -0.32143755831410237,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_margin",
+    "control": "target",
+    "mu_eV": -0.31943755831410237,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_margin",
+    "control": "zero",
+    "mu_eV": -0.32,
+    "admissible": 2,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_margin",
+    "control": "zero",
+    "mu_eV": -0.36,
+    "admissible": 2,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        -1,
+        -1,
+        0,
+        1,
+        -1,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_robust",
+    "control": "target",
+    "mu_eV": -0.32,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_robust",
+    "control": "target",
+    "mu_eV": -0.36,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_robust",
+    "control": "target",
+    "mu_eV": -0.4270094442660136,
+    "admissible": 5,
+    "valid_admissible": 3,
+    "ground": 3,
+    "invalid_ground": 0,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_robust",
+    "control": "target",
+    "mu_eV": -0.4250094442660136,
+    "admissible": 6,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_robust",
+    "control": "target",
+    "mu_eV": -0.32184195902781143,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_robust",
+    "control": "target",
+    "mu_eV": -0.31984195902781143,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_robust",
+    "control": "zero",
+    "mu_eV": -0.32,
+    "admissible": 2,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G03_robust",
+    "control": "zero",
+    "mu_eV": -0.36,
+    "admissible": 2,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        -1,
+        -1,
+        0,
+        1,
+        -1,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_margin",
+    "control": "target",
+    "mu_eV": -0.32,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_margin",
+    "control": "target",
+    "mu_eV": -0.36,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_margin",
+    "control": "target",
+    "mu_eV": -0.393070512572012,
+    "admissible": 4,
+    "valid_admissible": 2,
+    "ground": 2,
+    "invalid_ground": 0,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_margin",
+    "control": "target",
+    "mu_eV": -0.391070512572012,
+    "admissible": 6,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_margin",
+    "control": "target",
+    "mu_eV": -0.32100000000000006,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_margin",
+    "control": "target",
+    "mu_eV": -0.31900000000000006,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_margin",
+    "control": "zero",
+    "mu_eV": -0.32,
+    "admissible": 2,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_margin",
+    "control": "zero",
+    "mu_eV": -0.36,
+    "admissible": 1,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_robust",
+    "control": "target",
+    "mu_eV": -0.32,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_robust",
+    "control": "target",
+    "mu_eV": -0.36,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_robust",
+    "control": "target",
+    "mu_eV": -0.393468963687035,
+    "admissible": 4,
+    "valid_admissible": 2,
+    "ground": 2,
+    "invalid_ground": 0,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_robust",
+    "control": "target",
+    "mu_eV": -0.391468963687035,
+    "admissible": 6,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_robust",
+    "control": "target",
+    "mu_eV": -0.32126563407668207,
+    "admissible": 4,
+    "valid_admissible": 4,
+    "ground": 4,
+    "invalid_ground": 0,
+    "exact": true,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_robust",
+    "control": "target",
+    "mu_eV": -0.31926563407668207,
+    "admissible": 5,
+    "valid_admissible": 4,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_robust",
+    "control": "zero",
+    "mu_eV": -0.32,
+    "admissible": 2,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    ]
+  },
+  {
+    "candidate": "G06_robust",
+    "control": "zero",
+    "mu_eV": -0.36,
+    "admissible": 1,
+    "valid_admissible": 0,
+    "ground": 1,
+    "invalid_ground": 1,
+    "exact": false,
+    "ground_vectors": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        -1
+      ]
+    ]
+  }
+]

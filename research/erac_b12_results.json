@@ -1,0 +1,119 @@
+{
+  "HA": [
+    {
+      "k": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "upper_margin": -0.02566040225484656,
+      "gap": -0.025660402254850334,
+      "split": 0.08173248933532629,
+      "sites": [
+        [
+          0.0,
+          -0.543
+        ],
+        [
+          0.768,
+          -0.543
+        ]
+      ],
+      "charges": [
+        1,
+        -1
+      ]
+    },
+    {
+      "k": 3,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "upper_margin": 0.038210065970764595,
+      "gap": 0.038210065970764595,
+      "split": 0.017669988167724138,
+      "sites": [
+        [
+          -0.768,
+          -2.079
+        ],
+        [
+          0.0,
+          -0.543
+        ],
+        [
+          0.384,
+          -1.311
+        ]
+      ],
+      "charges": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "k": 4,
+      "status": 1,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "upper_margin": 0.05570622587428864,
+      "gap": 0.045866292678841125,
+      "split": 0.021766547680447834,
+      "sites": [
+        [
+          -1.92,
+          0.993
+        ],
+        [
+          0.0,
+          -0.543
+        ],
+        [
+          0.768,
+          -2.079
+        ],
+        [
+          0.768,
+          -0.768
+        ]
+      ],
+      "charges": [
+        -1,
+        1,
+        1,
+        -1
+      ]
+    }
+  ],
+  "FA": [
+    {
+      "k": 4,
+      "status": 1,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "upper_margin": 0.010464630644535566,
+      "gap": -0.016635759777296255,
+      "split": 0.050529444067291984,
+      "sites": [
+        [
+          -2.3040000000000003,
+          1.7610000000000001
+        ],
+        [
+          0.0,
+          0.768
+        ],
+        [
+          0.0,
+          1.536
+        ],
+        [
+          2.3040000000000003,
+          1.7610000000000001
+        ]
+      ],
+      "charges": [
+        -1,
+        1,
+        -1,
+        -1
+      ]
+    }
+  ]
+}

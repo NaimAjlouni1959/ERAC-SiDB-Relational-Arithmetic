@@ -1,0 +1,59 @@
+{
+  "equality": {
+    "states": 4,
+    "valid": 2,
+    "modes": {
+      "compatible": 7,
+      "multiple": 1,
+      "unique": 6,
+      "incompatible": 2
+    },
+    "min_gap": 1,
+    "sign_compatible_orientations": 2
+  },
+  "complement": {
+    "states": 4,
+    "valid": 2,
+    "modes": {
+      "compatible": 7,
+      "multiple": 1,
+      "unique": 6,
+      "incompatible": 2
+    },
+    "min_gap": 1,
+    "sign_compatible_orientations": 2
+  },
+  "HA": {
+    "states": 16,
+    "valid": 4,
+    "modes": {
+      "compatible": 50,
+      "multiple": 11,
+      "unique": 39,
+      "incompatible": 31
+    },
+    "min_gap": 1,
+    "sign_compatible_orientations": 2
+  },
+  "FA": {
+    "states": 32,
+    "valid": 8,
+    "modes": {
+      "compatible": 167,
+      "multiple": 55,
+      "unique": 112,
+      "incompatible": 76
+    },
+    "min_gap": 1,
+    "sign_compatible_orientations": 2
+  },
+  "EC07": {
+    "states": 1024,
+    "valid": 64,
+    "min_invalid_gap": 1,
+    "clamps": 19683,
+    "compatible": 9970,
+    "incompatible": 9713,
+    "unique": 3063
+  }
+}

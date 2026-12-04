@@ -1,0 +1,262 @@
+{
+  "HA": {
+    "coords": [
+      [
+        -0.768,
+        0.0
+      ],
+      [
+        0.384,
+        -0.768
+      ],
+      [
+        0.384,
+        0.768
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "fits": {
+      "1": {
+        "success": false,
+        "gap": null,
+        "u": null
+      },
+      "2": {
+        "success": false,
+        "gap": null,
+        "u": null
+      },
+      "4": {
+        "success": true,
+        "gap": 0.05570622587429097,
+        "u": [
+          0.3545627160379626,
+          0.31963413879381497,
+          0.31963413879381497,
+          0.5216813936608354
+        ]
+      }
+    },
+    "ternary_min": -0.8589871805087225,
+    "ternary_ground": [
+      [
+        -1,
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "valid_energy_range": [
+      -0.5891033002192705,
+      -0.5891033002192705
+    ],
+    "interval": [
+      -0.055706225874290916,
+      0.05570622587429097
+    ],
+    "modes": [
+      {
+        "mu": -0.32,
+        "shift": 0,
+        "base": {
+          "admissible": 1,
+          "valid_admissible": 0,
+          "ground": 1,
+          "valid_ground": 0
+        },
+        "compatible": 50,
+        "sound": 20,
+        "complete": 20,
+        "empty": 0,
+        "incompatible": 31
+      },
+      {
+        "mu": 0,
+        "shift": 0,
+        "base": {
+          "admissible": 4,
+          "valid_admissible": 4,
+          "ground": 4,
+          "valid_ground": 4
+        },
+        "compatible": 50,
+        "sound": 50,
+        "complete": 50,
+        "empty": 0,
+        "incompatible": 31
+      },
+      {
+        "mu": 2.7755575615628914e-17,
+        "shift": 0,
+        "base": {
+          "admissible": 4,
+          "valid_admissible": 4,
+          "ground": 4,
+          "valid_ground": 4
+        },
+        "compatible": 50,
+        "sound": 50,
+        "complete": 50,
+        "empty": 0,
+        "incompatible": 31
+      },
+      {
+        "mu": -0.32,
+        "shift": -0.32,
+        "base": {
+          "admissible": 4,
+          "valid_admissible": 4,
+          "ground": 3,
+          "valid_ground": 3
+        },
+        "compatible": 50,
+        "sound": 50,
+        "complete": 46,
+        "empty": 0,
+        "incompatible": 31
+      }
+    ]
+  },
+  "FA": {
+    "coords": [
+      [
+        -0.768,
+        -0.768
+      ],
+      [
+        -0.768,
+        0.768
+      ],
+      [
+        0.768,
+        -0.768
+      ],
+      [
+        0.768,
+        0.768
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "fits": {
+      "1": {
+        "success": true,
+        "gap": -0.11386161895103153,
+        "u": [
+          0.13239464591442035,
+          0.13239464591442035,
+          0.13239464591442035,
+          0.13239464591442035,
+          0.13239464591442035
+        ]
+      },
+      "2": {
+        "success": true,
+        "gap": 0.010464630644537676,
+        "u": [
+          0.25672089550998956,
+          0.25672089550998956,
+          0.25672089550998956,
+          0.25672089550998956,
+          0.38104714510555876
+        ]
+      },
+      "5": {
+        "success": true,
+        "gap": 0.01046463064453762,
+        "u": [
+          0.2567208955099896,
+          0.25672089550998956,
+          0.2567208955099896,
+          0.2567208955099896,
+          0.38104714510555876
+        ]
+      }
+    },
+    "ternary_min": -0.7620942902111174,
+    "ternary_ground": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "valid_energy_range": [
+      -0.44724446806276913,
+      -0.4472444680627689
+    ],
+    "interval": [
+      -0.010464630644537565,
+      0.010464630644537648
+    ],
+    "modes": [
+      {
+        "mu": -0.32,
+        "shift": 0,
+        "base": {
+          "admissible": 1,
+          "valid_admissible": 0,
+          "ground": 1,
+          "valid_ground": 0
+        },
+        "compatible": 167,
+        "sound": 48,
+        "complete": 48,
+        "empty": 0,
+        "incompatible": 76
+      },
+      {
+        "mu": 0,
+        "shift": 0,
+        "base": {
+          "admissible": 8,
+          "valid_admissible": 8,
+          "ground": 8,
+          "valid_ground": 8
+        },
+        "compatible": 167,
+        "sound": 167,
+        "complete": 167,
+        "empty": 0,
+        "incompatible": 76
+      },
+      {
+        "mu": 4.163336342344337e-17,
+        "shift": 0,
+        "base": {
+          "admissible": 8,
+          "valid_admissible": 8,
+          "ground": 8,
+          "valid_ground": 8
+        },
+        "compatible": 167,
+        "sound": 167,
+        "complete": 167,
+        "empty": 0,
+        "incompatible": 76
+      },
+      {
+        "mu": -0.32,
+        "shift": -0.32,
+        "base": {
+          "admissible": 8,
+          "valid_admissible": 8,
+          "ground": 4,
+          "valid_ground": 4
+        },
+        "compatible": 167,
+        "sound": 167,
+        "complete": 146,
+        "empty": 0,
+        "incompatible": 76
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "HA": {
+    "compatible": 50,
+    "complete": 50,
+    "gauge_error_eV": 0.0,
+    "unrestricted_grand_gap_eV": 0.05570622587429086,
+    "min_clamped_gap_eV": 0.05570622587429086,
+    "finite_penalty_threshold_eV": 0,
+    "candidate_perturbers": 183,
+    "target_shifted_eV": [
+      0.03456271603796257,
+      -0.00036586120618503637,
+      -0.00036586120618503637,
+      0.20168139366083543
+    ],
+    "relaxed_fits": {
+      "negative": {
+        "residual_l2_eV": 0.20462217279107875,
+        "max_error_eV": 0.20168139366083543,
+        "nonzero": 0
+      },
+      "positive": {
+        "residual_l2_eV": 0.10885322340142979,
+        "max_error_eV": 0.06301809199793978,
+        "nonzero": 2
+      },
+      "mixed": {
+        "residual_l2_eV": 0.0,
+        "max_error_eV": 2.7755575615628914e-17,
+        "nonzero": 4
+      }
+    }
+  },
+  "FA": {
+    "compatible": 167,
+    "complete": 167,
+    "gauge_error_eV": 2.220446049250313e-16,
+    "unrestricted_grand_gap_eV": 0.010464630644537731,
+    "min_clamped_gap_eV": 0.010464630644537565,
+    "finite_penalty_threshold_eV": 2.220446049250313e-16,
+    "candidate_perturbers": 181,
+    "target_shifted_eV": [
+      -0.0632791044900104,
+      -0.06327910449001045,
+      -0.0632791044900104,
+      -0.0632791044900104,
+      0.06104714510555875
+    ],
+    "relaxed_fits": {
+      "negative": {
+        "residual_l2_eV": 0.09626180673949393,
+        "max_error_eV": 0.09181123229739085,
+        "nonzero": 4
+      },
+      "positive": {
+        "residual_l2_eV": 0.14051239869054177,
+        "max_error_eV": 0.06327910449001045,
+        "nonzero": 0
+      },
+      "mixed": {
+        "residual_l2_eV": 0.0,
+        "max_error_eV": 4.85722573273506e-17,
+        "nonzero": 5
+      }
+    }
+  }
+}

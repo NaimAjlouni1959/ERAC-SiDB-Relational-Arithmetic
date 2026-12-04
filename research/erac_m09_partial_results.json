@@ -1,0 +1,1460 @@
+[
+  {
+    "name": "2_margin",
+    "radii": [
+      0.35385062449538873,
+      0.35385062449538873
+    ],
+    "nominal": [
+      [
+        false,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "corners": [
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "name": "2_robust",
+    "radii": [
+      0.40440071370895225,
+      0.40440071370900776
+    ],
+    "nominal": [
+      [
+        false,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "corners": [
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "name": "3_margin",
+    "radii": [
+      0.35385062449538873,
+      0.35385062449538873
+    ],
+    "nominal": [
+      [
+        false,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "corners": [
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "name": "3_robust",
+    "radii": [
+      0.40440071370900776,
+      0.40440071370895225
+    ],
+    "nominal": [
+      [
+        false,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "corners": [
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029946696076982304,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0029667278603437985,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0027094629783937507,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0026841823498348627,
+        "exact": [
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "name": "6_margin",
+    "radii": [
+      0.23242981709675758,
+      0.23242981709675758
+    ],
+    "nominal": [
+      [
+        false,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "corners": [
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0019536714293598156,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0019536714293598156,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0019536714293598156,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0019536714293598156,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0019602250941644916,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0019602250941644916,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0019602250941644916,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0019602250941644916,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0017676074837063016,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0017676074837063016,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0017676074837063016,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0017676074837063016,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.001773536989958413,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.001773536989958413,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.001773536989958413,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.001773536989958413,
+        "exact": [
+          false,
+          true
+        ]
+      }
+    ]
+  },
+  {
+    "name": "6_robust",
+    "radii": [
+      0.2656340766819809,
+      0.26563407668200867
+    ],
+    "nominal": [
+      [
+        false,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "corners": [
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0019536714293598156,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0019536714293598156,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0019536714293598156,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0019536714293598156,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0019602250941644916,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0019602250941644916,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0019602250941644916,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.32,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0019602250941644916,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0017676074837063016,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0017676074837063016,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.0017676074837063016,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          4.75,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.0017676074837063016,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.001773536989958413,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.37,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.001773536989958413,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.56
+        ],
+        "feasible": true,
+        "gap": 0.001773536989958413,
+        "exact": [
+          false,
+          true
+        ]
+      },
+      {
+        "theta": [
+          5.88,
+          5.25,
+          -0.35,
+          0.62
+        ],
+        "feasible": true,
+        "gap": 0.001773536989958413,
+        "exact": [
+          false,
+          true
+        ]
+      }
+    ]
+  }
+]

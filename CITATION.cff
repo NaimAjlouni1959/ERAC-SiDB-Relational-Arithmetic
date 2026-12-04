@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite it using the metadata below."
+title: "ERAC: Geometry-Constrained Relational Arithmetic in Silicon Dangling Bonds — Representability, Charge Stability and Robustness Limits (research artifact)"
+version: "2.0.0"
+date-released: "2026-12-04"
+type: software
+license: MIT
+authors:
+  - family-names: Ajlouni
+    given-names: Naim M.
+    affiliation: Istanbul Atlas University
+    orcid: "https://orcid.org/0000-0002-5116-8933"
+repository-code: "https://github.com/NaimAjlouni1959/ERAC-SiDB-Relational-Arithmetic"
+keywords:
+  - silicon dangling bonds
+  - relational arithmetic
+  - electrostatic logic
+  - ground-state synthesis
+  - charge stability
+  - robust optimisation
