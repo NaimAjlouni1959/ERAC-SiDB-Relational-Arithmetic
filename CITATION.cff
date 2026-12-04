@@ -4,6 +4,7 @@ title: "ERAC: Geometry-Constrained Relational Arithmetic in Silicon Dangling Bon
 version: "2.0.0"
 date-released: "2026-12-04"
 type: software
+doi: "10.5281/zenodo.24842315"
 license: MIT
 authors:
   - family-names: Ajlouni

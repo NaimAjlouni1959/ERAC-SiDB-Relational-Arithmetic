@@ -1,5 +1,7 @@
 # ERAC — SiDB relational arithmetic
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24842315.svg)](https://doi.org/10.5281/zenodo.24842315)
+
 Research artifact accompanying manuscript V2.0 (conditional research draft). All data are computationally generated, not measured device data.
 
 ## Quick start (Windows Anaconda Prompt or Linux)
@@ -31,4 +33,4 @@ At the adopted nominal point, six differential candidates pass Model A. Fixed co
 Source code (`*.py`) is released under the MIT License (`LICENSE`). Data, figures, tables and fixtures are released under CC BY 4.0 (`LICENSE-DATA`).
 
 ## Citation
-Please cite this artifact using `CITATION.cff` or the Zenodo DOI of the release you used. Do not claim independent SiQAD verification; see docs/LIMITATIONS.md.
+Please cite this artifact using `CITATION.cff` or its Zenodo DOI: version 2.0.0 is [10.5281/zenodo.24842316](https://doi.org/10.5281/zenodo.24842316); the all-versions (concept) DOI is [10.5281/zenodo.24842315](https://doi.org/10.5281/zenodo.24842315). Do not claim independent SiQAD verification; see docs/LIMITATIONS.md.
